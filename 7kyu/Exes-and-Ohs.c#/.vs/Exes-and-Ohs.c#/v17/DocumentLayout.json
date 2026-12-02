@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Documents\\Codewars\\7kyu\\Exes-and-Ohs.c#\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{37013004-540A-4A34-B35D-DC8818A5FD77}|Exes-and-Ohs.c#\\Exes-and-Ohs.c#.csproj|c:\\users\\user\\documents\\codewars\\7kyu\\exes-and-ohs.c#\\exes-and-ohs.c#\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37013004-540A-4A34-B35D-DC8818A5FD77}|Exes-and-Ohs.c#\\Exes-and-Ohs.c#.csproj|solutionrelative:exes-and-ohs.c#\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Codewars\\7kyu\\Exes-and-Ohs.c#\\Exes-and-Ohs.c#\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "Exes-and-Ohs.c#\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Codewars\\7kyu\\Exes-and-Ohs.c#\\Exes-and-Ohs.c#\\UnitTest1.cs",
+              "RelativeToolTip": "Exes-and-Ohs.c#\\UnitTest1.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAqwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T14:40:38.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
